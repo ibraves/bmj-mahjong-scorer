@@ -1,0 +1,593 @@
+{
+  "limit": {
+    "value": 1000
+  },
+  "rounding": {
+    "rule": "none",
+    "houseRule": true
+  },
+  "groundScore": {
+    "sets": [
+      {
+        "id": "pung_simple",
+        "label": "Pung, suit tiles 2–8",
+        "exposed": 2,
+        "concealed": 4
+      },
+      {
+        "id": "pung_major",
+        "label": "Pung, winds, dragons, 1s and 9s",
+        "exposed": 4,
+        "concealed": 8
+      },
+      {
+        "id": "kong_simple",
+        "label": "Kong, suit tiles 2–8",
+        "exposed": 8,
+        "concealed": 16
+      },
+      {
+        "id": "kong_major",
+        "label": "Kong, winds, dragons, 1s and 9s",
+        "exposed": 16,
+        "concealed": 32
+      },
+      {
+        "id": "chow",
+        "label": "Chow",
+        "exposed": 0,
+        "concealed": 0
+      }
+    ],
+    "bonusTile": {
+      "id": "bonus_tile",
+      "label": "Each flower or season",
+      "points": 4
+    },
+    "extras": [
+      {
+        "id": "pair_dragons",
+        "label": "Any pair of dragons",
+        "who": "all",
+        "points": 2
+      },
+      {
+        "id": "pair_own_wind",
+        "label": "Pair of own wind",
+        "who": "all",
+        "points": 2
+      },
+      {
+        "id": "pair_round_wind",
+        "label": "Pair of the wind of the round",
+        "who": "all",
+        "points": 2
+      },
+      {
+        "id": "east_first_discard",
+        "label": "Claiming the first discard made by East",
+        "who": "all",
+        "points": 2
+      },
+      {
+        "id": "chow_only_place",
+        "label": "Going Mah Jong with a chow tile in the only possible place",
+        "who": "winner",
+        "points": 2
+      },
+      {
+        "id": "drawn_from_wall",
+        "label": "Drawing the winning tile from the wall",
+        "who": "winner",
+        "points": 2,
+        "winMethods": [
+          "wall_draw",
+          "loose_tile"
+        ],
+        "houseRule": true
+      },
+      {
+        "id": "completes_pair",
+        "label": "Completing the pair with the winning tile",
+        "who": "winner",
+        "points": 2,
+        "suppressedBy": "drawn_from_wall"
+      },
+      {
+        "id": "mah_jong",
+        "label": "Going Mah Jong",
+        "who": "winner",
+        "points": 20
+      }
+    ]
+  },
+  "doubles": {
+    "items": [
+      {
+        "id": "dragon_pung",
+        "label": "Pung or kong of dragons",
+        "who": "all",
+        "doubles": 1,
+        "per": "set"
+      },
+      {
+        "id": "own_wind_pung",
+        "label": "Pung or kong of own wind",
+        "who": "all",
+        "doubles": 1
+      },
+      {
+        "id": "round_wind_pung",
+        "label": "Pung or kong of the wind of the round",
+        "who": "all",
+        "doubles": 1
+      },
+      {
+        "id": "own_season",
+        "label": "Holding own season",
+        "who": "all",
+        "doubles": 1
+      },
+      {
+        "id": "own_flower",
+        "label": "Holding own flower",
+        "who": "all",
+        "doubles": 1
+      },
+      {
+        "id": "one_suit_honours",
+        "label": "One suit with winds and/or dragons",
+        "who": "winner_or_fishing",
+        "doubles": 1
+      },
+      {
+        "id": "no_chows",
+        "label": "No chows",
+        "who": "winner_or_fishing",
+        "doubles": 1
+      },
+      {
+        "id": "loose_tile",
+        "label": "Mah Jong with a loose tile off the wall",
+        "who": "winner",
+        "doubles": 1
+      },
+      {
+        "id": "last_tile",
+        "label": "Mah Jong with the last tile of the wall",
+        "who": "winner",
+        "doubles": 1
+      },
+      {
+        "id": "robbing_kong",
+        "label": "Mah Jong by robbing a kong",
+        "who": "winner",
+        "doubles": 1
+      },
+      {
+        "id": "concealed_mah_jong",
+        "label": "Concealed Mah Jong (all tiles drawn from the wall)",
+        "who": "winner",
+        "doubles": 2,
+        "winMethods": [
+          "wall_draw",
+          "loose_tile"
+        ]
+      },
+      {
+        "id": "purity",
+        "label": "All one suit, no winds, no dragons",
+        "who": "all",
+        "doubles": 3,
+        "alsoGrants": [
+          "no_chows"
+        ]
+      },
+      {
+        "id": "honours_only",
+        "label": "Honour tiles only",
+        "who": "all",
+        "doubles": 3,
+        "replaces": [
+          "no_chows",
+          "one_suit_honours"
+        ]
+      },
+      {
+        "id": "terminals_one_suit",
+        "label": "Honour hand with the terminals all one suit",
+        "who": "all",
+        "doubles": 1
+      },
+      {
+        "id": "bouquet_seasons",
+        "label": "Bouquet of seasons (all four)",
+        "who": "all",
+        "doubles": 2,
+        "replaces": [
+          "own_season"
+        ]
+      },
+      {
+        "id": "bouquet_flowers",
+        "label": "Bouquet of flowers (all four)",
+        "who": "all",
+        "doubles": 2,
+        "replaces": [
+          "own_flower"
+        ]
+      }
+    ]
+  },
+  "specialHands": {
+    "fishingFraction": "2/5",
+    "levels": [
+      {
+        "id": "half_limit",
+        "label": "Half limit",
+        "winning": 500,
+        "fishing": 200
+      },
+      {
+        "id": "limit",
+        "label": "Limit",
+        "winning": 1000,
+        "fishing": 400
+      },
+      {
+        "id": "middle_limit",
+        "label": "Middle limit",
+        "winning": 1500,
+        "fishing": 600
+      },
+      {
+        "id": "double_limit",
+        "label": "Double limit",
+        "winning": 2000,
+        "fishing": 800
+      }
+    ],
+    "exposedPungsKey": {
+      "no": "Whole hand concealed",
+      "half": "Pungs may be exposed, at half score",
+      "full": "Pungs may be exposed, at full score"
+    },
+    "calculated": [
+      {
+        "id": "ordinary",
+        "name": "Ordinary Mah Jong",
+        "needs": "Four pungs or kongs (or three pungs or kongs and a chow) and a pair, all in the same suit, including winds and dragons"
+      },
+      {
+        "id": "purity",
+        "name": "Purity",
+        "needs": "Four pungs or kongs (or three pungs or kongs and a chow) and a pair, all in the same suit, not including winds and dragons"
+      },
+      {
+        "id": "all_honour",
+        "name": "All Honour",
+        "needs": "Four pungs or kongs and a pair of winds, dragons, 1s and/or 9s"
+      }
+    ],
+    "fixed": [
+      {
+        "id": "wriggly_snake",
+        "name": "Wriggly Snake",
+        "needs": "Run of 1 to 9 in any one suit, plus East, South, West and North winds, plus a pair of any tile",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "run_pung_pair",
+        "name": "Run, Pung & Pair",
+        "needs": "Run of 1 to 9, plus a pung and a pair, all in the same suit",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "gretas_garden",
+        "name": "Greta's Garden",
+        "needs": "Run of 1 to 7 all in one suit, plus East, South, West and North winds, plus Green, Red and White dragons",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "gretas_dragon",
+        "name": "Greta's Dragon",
+        "needs": "Run of 1 to 7 all in one suit, plus East, South, West and North winds, plus a pung or kong of any dragon",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "gerties_garter",
+        "name": "Gertie's Garter",
+        "needs": "Run of 1 to 7 in each of two suits",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "red_lantern",
+        "name": "Red Lantern",
+        "needs": "Run of 1 to 7 in any one suit, plus a pair of any suit tile, plus a pung or kong of your own wind, plus a pung or kong of Red dragons",
+        "winning": 2000,
+        "fishing": 800,
+        "exposedPungs": "half"
+      },
+      {
+        "id": "gates_of_heaven",
+        "name": "Gates of Heaven",
+        "needs": "Run of 2 to 8 in any one suit, plus a pair of any suit tile, plus a pung or kong of 1s and a pung or kong of 9s, all in the same suit",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "confused_gates",
+        "name": "Confused Gates",
+        "needs": "As Gates of Heaven, but spread across three different suits",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "windy_chow",
+        "name": "Windy Chow",
+        "needs": "A chow in each suit, plus East, South, West and North winds, with one wind paired",
+        "winning": 500,
+        "fishing": 200,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "big_robert",
+        "name": "Big Robert",
+        "needs": "Three runs of four tiles, one in each suit, plus a pair of winds or dragons",
+        "winning": 500,
+        "fishing": 200,
+        "exposedPungs": "no",
+        "variants": [
+          {
+            "id": "same_numbers",
+            "label": "Runs use the same numbers in each suit",
+            "winning": 1000,
+            "fishing": 400
+          }
+        ]
+      },
+      {
+        "id": "moon_bottom_well",
+        "name": "Moon at Bottom of Well",
+        "needs": "Four chows (three in ascending order) and a pair, all circles",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "knitting",
+        "name": "Knitting",
+        "needs": "Seven pairs, with the same numbers in two suits",
+        "winning": 500,
+        "fishing": 200,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "triple_knitting",
+        "name": "Triple Knitting",
+        "needs": "Four sets of the same number in all three suits, plus a knitting pair",
+        "winning": 500,
+        "fishing": 200,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "all_pair",
+        "name": "All Pair",
+        "needs": "Seven pairs in any one suit, which may include winds and/or dragons",
+        "winning": 500,
+        "fishing": 200,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "all_pair_honours",
+        "name": "All Pair Honours",
+        "needs": "Seven pairs, which may be winds, dragons, 1s and 9s",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "heavenly_twins",
+        "name": "Heavenly Twins",
+        "needs": "Seven pairs in the same suit, with no winds or dragons",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "windfall",
+        "name": "Windfall",
+        "needs": "East, South, West and North winds, plus five pairs in any one suit",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "all_pair_ruby_jade",
+        "name": "All Pair Ruby Jade",
+        "needs": "Five pairs of red and green bamboos, plus a pair of Red dragons and a pair of Green dragons",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "sparrows_sanctuary",
+        "name": "Sparrow's Sanctuary",
+        "needs": "Two pairs of 1 bamboo, plus a pair of each green bamboo (2, 3, 4, 6 and 8)",
+        "winning": 1500,
+        "fishing": 600,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "windy_ones",
+        "name": "Windy Ones",
+        "needs": "East, South, West and North winds (one wind paired), plus a pung or kong of 1s in each suit",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "half"
+      },
+      {
+        "id": "windy_nines",
+        "name": "Windy Nines",
+        "needs": "East, South, West and North winds (one wind paired), plus a pung or kong of 9s in each suit",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "half"
+      },
+      {
+        "id": "hachi_ban",
+        "name": "Hachi Ban",
+        "needs": "Three pairs of winds (or a pair each of Green, Red and White dragons), plus a run of 1 to 8 or 2 to 9, all in one suit",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "four_blessings",
+        "name": "Four Blessings",
+        "needs": "A pung each of East, South, West and North winds, plus a pair of any tile",
+        "winning": 1500,
+        "fishing": 600,
+        "exposedPungs": "full"
+      },
+      {
+        "id": "grand_sequence",
+        "name": "Grand Sequence",
+        "needs": "A pung or kong of any wind or dragon, plus a run of 1 to 9 in any one suit, plus a pair of two suit tiles",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "dragonfly",
+        "name": "Dragonfly",
+        "needs": "Green, Red and White dragons, plus a pung or kong in each suit, plus a pair in any suit",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "half"
+      },
+      {
+        "id": "dragons_breath",
+        "name": "Dragon's Breath",
+        "needs": "Green, Red and White dragons with one dragon paired, plus five pairs in any one suit",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "wriggly_dragon",
+        "name": "Wriggly Dragon",
+        "needs": "Green, Red and White dragons, plus a pair of dragons, plus a run of 1 to 9 in any one suit",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "green_jade",
+        "name": "Green Jade",
+        "needs": "A pung of Green dragons, plus three pungs or kongs and a pair, all bamboos",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "full"
+      },
+      {
+        "id": "red_coral",
+        "name": "Red Coral",
+        "needs": "A pung of Red dragons, plus three pungs or kongs and a pair, all characters",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "full"
+      },
+      {
+        "id": "white_opal",
+        "name": "White Opal",
+        "needs": "A pung of White dragons, plus three pungs or kongs and a pair, all circles",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "full"
+      },
+      {
+        "id": "guardian_dragon",
+        "name": "Guardian Dragon",
+        "needs": "A pung or kong and a pair of any dragons, plus a run of 1 to 9 in any one suit",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "three_great_scholars",
+        "name": "Three Great Scholars",
+        "needs": "A pung each of Green, Red and White dragons, plus a pung or kong (or a chow) and a pair in any one suit",
+        "winning": 1500,
+        "fishing": 600,
+        "exposedPungs": "full"
+      },
+      {
+        "id": "unique_wonder",
+        "name": "Unique Wonder",
+        "needs": "East, South, West and North winds, plus Green, Red and White dragons, plus the 1 and 9 of each suit, plus a pair of any tile",
+        "winning": 2000,
+        "fishing": 800,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "five_odd_honours",
+        "name": "Five Odd Honours",
+        "needs": "Five different honours (no pair), plus a run of 1 to 9 in any one suit",
+        "winning": 500,
+        "fishing": 200,
+        "exposedPungs": "no"
+      },
+      {
+        "id": "dragons_tail",
+        "name": "Dragon's Tail",
+        "needs": "A pung or kong of dragons and a pair of winds (or vice versa), plus a run of 1 to 9 in any one suit",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "half"
+      },
+      {
+        "id": "hovering_angel",
+        "name": "Hovering Angel",
+        "needs": "A pair of dragons, plus a pung or kong of your own wind, plus a chow in each suit",
+        "winning": 1000,
+        "fishing": 400,
+        "exposedPungs": "no"
+      }
+    ]
+  },
+  "settlement": {
+    "eastMultiplier": 2,
+    "eastMultiplierAfterLimit": true,
+    "losersSettleDifferences": true,
+    "drawPayments": false,
+    "defaultLevel": "advanced",
+    "levels": {
+      "beginner": "Score winning hands only",
+      "intermediate": "Score winning and fishing hands",
+      "advanced": "Score all hands"
+    }
+  },
+  "game": {
+    "eastRetainsDealAfterWin": {
+      "value": true,
+      "houseRule": true
+    },
+    "eastRetainsDealAfterDraw": {
+      "value": true,
+      "houseRule": true
+    }
+  }
+}
