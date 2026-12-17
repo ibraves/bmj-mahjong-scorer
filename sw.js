@@ -1,6 +1,6 @@
 // Offline support for BMJ Mahjong Scorer.
 // BUILD_ID is replaced by tool/build_web.sh, so each deploy gets a new cache.
-const BUILD_ID = 'e1bc0c1b3f24';
+const BUILD_ID = 'ae9990cb338f';
 const CACHE = 'bmj-' + BUILD_ID;
 
 // Always try the network first for these, so a new deploy is picked up.
