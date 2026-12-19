@@ -14,8 +14,8 @@
       "urlHashed": true
     },
     {
-      "url": "assets/FontManifest.eee3a2f3.json",
-      "hash": "eee3a2f3",
+      "url": "assets/FontManifest.c5596f51.json",
+      "hash": "c5596f51",
       "size": 302,
       "urlHashed": true
     },
@@ -44,9 +44,9 @@
       "urlHashed": true
     },
     {
-      "url": "assets/fonts/MaterialIcons-Regular.ddb6cf67.otf",
-      "hash": "ddb6cf67",
-      "size": 10552,
+      "url": "assets/fonts/MaterialIcons-Regular.fc0a9e13.otf",
+      "hash": "fc0a9e13",
+      "size": 11052,
       "urlHashed": true
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "c1dd52e3",
+      "hash": "91bf9052",
       "size": 14977,
       "urlHashed": false
     },
@@ -195,14 +195,14 @@
     },
     {
       "url": "index.html",
-      "hash": "57886dbf",
-      "size": 1178,
+      "hash": "d10b102d",
+      "size": 1227,
       "urlHashed": false
     },
     {
-      "url": "main.dart.e50b2bb3.js",
-      "hash": "e50b2bb3",
-      "size": 3196112,
+      "url": "main.dart.aef8d20e.js",
+      "hash": "aef8d20e",
+      "size": 3271437,
       "urlHashed": true
     },
     {
@@ -212,9 +212,39 @@
       "urlHashed": false
     },
     {
+      "url": "ort/LICENSE.txt",
+      "hash": "2f07c727",
+      "size": 1073,
+      "urlHashed": false
+    },
+    {
+      "url": "ort/ort-wasm-simd-threaded.mjs",
+      "hash": "30ed0b5c",
+      "size": 24738,
+      "urlHashed": false
+    },
+    {
+      "url": "ort/ort-wasm-simd-threaded.wasm",
+      "hash": "4b884c20",
+      "size": 14848852,
+      "urlHashed": false
+    },
+    {
+      "url": "ort/ort.wasm.min.js",
+      "hash": "b8a78c40",
+      "size": 53796,
+      "urlHashed": false
+    },
+    {
       "url": "sw.js",
       "hash": "09ba74f9",
       "size": 2607,
+      "urlHashed": false
+    },
+    {
+      "url": "tile_detector.js",
+      "hash": "9837b312",
+      "size": 6145,
       "urlHashed": false
     },
     {
