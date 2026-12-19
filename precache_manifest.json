@@ -14,8 +14,8 @@
       "urlHashed": true
     },
     {
-      "url": "assets/FontManifest.7e3d2b20.json",
-      "hash": "7e3d2b20",
+      "url": "assets/FontManifest.040c529c.json",
+      "hash": "040c529c",
       "size": 302,
       "urlHashed": true
     },
@@ -44,9 +44,9 @@
       "urlHashed": true
     },
     {
-      "url": "assets/fonts/MaterialIcons-Regular.1da5cd1c.otf",
-      "hash": "1da5cd1c",
-      "size": 9168,
+      "url": "assets/fonts/MaterialIcons-Regular.b9e3e376.otf",
+      "hash": "b9e3e376",
+      "size": 9540,
       "urlHashed": true
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "ffab2e71",
+      "hash": "ba5c65e2",
       "size": 14977,
       "urlHashed": false
     },
@@ -200,9 +200,9 @@
       "urlHashed": false
     },
     {
-      "url": "main.dart.30f7c132.js",
-      "hash": "30f7c132",
-      "size": 3125199,
+      "url": "main.dart.edf70fde.js",
+      "hash": "edf70fde",
+      "size": 3137566,
       "urlHashed": true
     },
     {
