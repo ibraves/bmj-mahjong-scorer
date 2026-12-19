@@ -14,8 +14,8 @@
       "urlHashed": true
     },
     {
-      "url": "assets/FontManifest.c5596f51.json",
-      "hash": "c5596f51",
+      "url": "assets/FontManifest.de1d2a7c.json",
+      "hash": "de1d2a7c",
       "size": 302,
       "urlHashed": true
     },
@@ -44,9 +44,9 @@
       "urlHashed": true
     },
     {
-      "url": "assets/fonts/MaterialIcons-Regular.fc0a9e13.otf",
-      "hash": "fc0a9e13",
-      "size": 11052,
+      "url": "assets/fonts/MaterialIcons-Regular.b3666379.otf",
+      "hash": "b3666379",
+      "size": 11280,
       "urlHashed": true
     },
     {
@@ -146,9 +146,21 @@
       "urlHashed": false
     },
     {
+      "url": "favicon 2.png",
+      "hash": "5af4b7a7",
+      "size": 601,
+      "urlHashed": false
+    },
+    {
       "url": "favicon.png",
       "hash": "5af4b7a7",
       "size": 601,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter 2.js",
+      "hash": "d2e7708f",
+      "size": 13169,
       "urlHashed": false
     },
     {
@@ -159,8 +171,14 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "91bf9052",
+      "hash": "d0e7fa14",
       "size": 14977,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-192 2.png",
+      "hash": "2f212c6f",
+      "size": 3243,
       "urlHashed": false
     },
     {
@@ -170,9 +188,21 @@
       "urlHashed": false
     },
     {
+      "url": "icons/Icon-512 2.png",
+      "hash": "375943b0",
+      "size": 9580,
+      "urlHashed": false
+    },
+    {
       "url": "icons/Icon-512.png",
       "hash": "375943b0",
       "size": 9580,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-192 2.png",
+      "hash": "f8a666ac",
+      "size": 2581,
       "urlHashed": false
     },
     {
@@ -182,9 +212,21 @@
       "urlHashed": false
     },
     {
+      "url": "icons/Icon-maskable-512 2.png",
+      "hash": "29ba9198",
+      "size": 7566,
+      "urlHashed": false
+    },
+    {
       "url": "icons/Icon-maskable-512.png",
       "hash": "29ba9198",
       "size": 7566,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/apple-touch-icon 2.png",
+      "hash": "9491eacb",
+      "size": 2349,
       "urlHashed": false
     },
     {
@@ -200,10 +242,22 @@
       "urlHashed": false
     },
     {
-      "url": "main.dart.aef8d20e.js",
+      "url": "main.dart.12acffeb.js",
+      "hash": "12acffeb",
+      "size": 3303089,
+      "urlHashed": true
+    },
+    {
+      "url": "main.dart.aef8d20e 2.js",
       "hash": "aef8d20e",
       "size": 3271437,
-      "urlHashed": true
+      "urlHashed": false
+    },
+    {
+      "url": "manifest 2.json",
+      "hash": "3ef6aea4",
+      "size": 763,
+      "urlHashed": false
     },
     {
       "url": "manifest.json",
@@ -236,9 +290,21 @@
       "urlHashed": false
     },
     {
+      "url": "sw 2.js",
+      "hash": "403ce475",
+      "size": 2607,
+      "urlHashed": false
+    },
+    {
       "url": "sw.js",
       "hash": "09ba74f9",
       "size": 2607,
+      "urlHashed": false
+    },
+    {
+      "url": "tile_detector 2.js",
+      "hash": "4c7344dd",
+      "size": 6397,
       "urlHashed": false
     },
     {
