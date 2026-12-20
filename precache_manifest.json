@@ -183,7 +183,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "25ae4660",
+      "hash": "7597f60c",
       "size": 14977,
       "urlHashed": false
     },
@@ -290,16 +290,16 @@
       "urlHashed": false
     },
     {
+      "url": "main.dart.9876f614.js",
+      "hash": "9876f614",
+      "size": 3366277,
+      "urlHashed": true
+    },
+    {
       "url": "main.dart.aef8d20e 2.js",
       "hash": "aef8d20e",
       "size": 3271437,
       "urlHashed": false
-    },
-    {
-      "url": "main.dart.bbd0f6a4.js",
-      "hash": "bbd0f6a4",
-      "size": 3359942,
-      "urlHashed": true
     },
     {
       "url": "manifest 2.json",
