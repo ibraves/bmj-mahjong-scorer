@@ -1,0 +1,3 @@
+Tile recognition model: trained on the app owner's own photos of their tile set.
+Detector: FCOS from torchvision (BSD-3-Clause) with a MobileNetV3 backbone started from torchvision's ImageNet weights.
+Runtime: onnxruntime-web (MIT), in web/ort/.
