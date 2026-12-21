@@ -183,7 +183,7 @@
     },
     {
       "url": "flutter_bootstrap.js",
-      "hash": "f5055e40",
+      "hash": "54e2678b",
       "size": 14977,
       "urlHashed": false
     },
@@ -290,9 +290,9 @@
       "urlHashed": false
     },
     {
-      "url": "main.dart.6668b1c9.js",
-      "hash": "6668b1c9",
-      "size": 3371045,
+      "url": "main.dart.0282c12f.js",
+      "hash": "0282c12f",
+      "size": 3371046,
       "urlHashed": true
     },
     {
@@ -345,8 +345,8 @@
     },
     {
       "url": "odds_worker.js",
-      "hash": "b6e485dd",
-      "size": 176620,
+      "hash": "733e8fab",
+      "size": 176621,
       "urlHashed": false
     },
     {
