@@ -2334,7 +2334,7 @@ if(!(q<b8.length))return A.c(b8,q)
 j+=b8[q]}}i=Math.min(4*b6,b7.length)
 b8=u.eQ
 t=A.b([],b8)
-for(q=0;q<b6;++q)t.push(Math.pow(0.97,q))
+for(q=0;q<b6;++q)t.push(Math.pow(0.94,q))
 h=new A.h6()
 h.bA(1872)
 g=A.P(b6,0,!1,u.i)
@@ -2363,7 +2363,7 @@ if(s)if(!c0.bt(a3)){if(a7===3)r=c0.aT(a3)}else r=!0
 if(r){c0.ai(a3,!0)
 a4=!0}++a7}a9=c0.bo(a4)
 if(a9>0){if(!(a6<t.length))return A.c(t,a6)
-s=t[a6]*0.03
+s=t[a6]*0.06
 b+=s
 a+=s*a9}}a8=!1}if(a5>0){if(!(a6<t.length))return A.c(t,a6)
 s=t[a6]
